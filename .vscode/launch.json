@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Змейка: последняя версия",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/snake-ossetia/steps/design.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}/snake-ossetia/steps"
+    }
+  ]
+}

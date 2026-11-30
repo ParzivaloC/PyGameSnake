@@ -1,4 +1,3 @@
-"""Змейка: Осетия. Финальная версия (шаг 5)."""
 import random
 import tkinter as tk
 
@@ -17,7 +16,7 @@ BIG_PIE_POINTS = 3
 
 BG = "#0f1a26"
 FLAG = ["#f5f5f5", "#c8102e", "#ffd24a"]
-GAME_OVER_TEXT = "Игра окончена!"
+GAME_OVER_TEXT = "Хъазт фæцис!"
 
 
 snake = []
@@ -108,7 +107,7 @@ def draw():
 
 
 def update_label():
-    info_label.config(text=f"Пироги: {score}   Уровень: {level}")
+    info_label.config(text=f"Чъирита: {score}   Æмвæзад: {level}")
 
 
 # ---------- логика ----------
@@ -172,7 +171,7 @@ def game_over():
     global running
     running = False
     canvas.create_text(COLS * CELL // 2, ROWS * CELL // 2,
-                       text=f"{GAME_OVER_TEXT}\nПироги: {score}\nПробел - заново",
+                       text=f"{GAME_OVER_TEXT}\nЧъирита: {score}\nПробел - нæуæгæй",
                        fill=FLAG[2], font=("Consolas", 24, "bold"), justify="center")
     beep(200, 300)
 
